@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261128-204339-fb2f",
+      "title": "Venomnomnóm",
+      "commanders": [
+        "Venomnomnóm"
+      ],
+      "guild": {
+        "id": "DFC4F4C1-99CD-EE11-81B7-C3B1C0E42B51",
+        "name": "The Upper Echelons",
+        "tag": "KEKW"
+      },
+      "dateStart": "2026-11-28T19:43:39.000Z",
+      "dateEnd": "2026-11-28T20:09:51.560Z",
+      "dateLabel": "28-11-2026, 20:43:39 - 28-11-2026, 21:09:51",
+      "url": "https://Xerioux.github.io/gw2reports/?report=20261128-204339-fb2f",
+      "publishedBy": "Xerioux",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 8,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 31,
+        "avgEnemySize": 33
+      }
+    },
+    {
       "id": "20261128-201214-uxyx",
       "title": "Venomnomnóm",
       "commanders": [
